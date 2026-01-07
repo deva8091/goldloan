@@ -1,0 +1,46 @@
+.list-controls {
+    margin-bottom: 2rem;
+    padding: 1rem;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: #f8f9fa;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+}
+
+.search-bar input {
+    border: none;
+    background: transparent;
+    padding: 0.5rem;
+    width: 100%;
+}
+
+.table-card {
+    padding: 0;
+    overflow: hidden;
+}
+
+.btn-action {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.4rem 0.8rem;
+    background: var(--success);
+    color: white;
+    font-size: 0.85rem;
+    border-radius: 6px;
+}
+
+.btn-action:hover {
+    background: #219150;
+}
+
+small {
+    display: block;
+    font-size: 0.75rem;
+}
